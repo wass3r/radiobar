@@ -56,24 +56,24 @@ chardet = ">=3.0.2"
 
 [[package]]
 name = "briefcase"
-version = "0.4.6"
+version = "0.4.8"
 description = "Tools to support converting a Python project into a standalone native application."
 optional = false
 python-versions = ">=3.11"
 groups = ["main"]
 files = [
-    {file = "briefcase-0.4.6-py3-none-any.whl", hash = "sha256:5a02c1033bac8d4b33ece5bc0a5c0f29f220bf5d3deee30d8c2a4ac352329441"},
-    {file = "briefcase-0.4.6.tar.gz", hash = "sha256:d8a78ff8acc97c5df6ad15560f2fb2e8508476e1ea1b331ef4cae6839dbbf804"},
+    {file = "briefcase-0.4.8-py3-none-any.whl", hash = "sha256:1456e7bda8857fe408257c016d0e2665a11eedf0ac6f9aac1bc08bf6e7d69110"},
+    {file = "briefcase-0.4.8.tar.gz", hash = "sha256:db4d2fb5d89180bdf5ea1f6384c5726a793d79e7c8f62d34778a0751d1be537c"},
 ]
 
 [package.dependencies]
 chardet = "<8.0"
 cookiecutter = ">=2.6.0,<3.0"
-dmgbuild = {version = ">=1.6.4,<2.0", markers = "sys_platform == \"darwin\""}
+dmgbuild = {version = ">=2.0.0,<3.0", markers = "sys_platform == \"darwin\""}
 GitPython = ">=3.1,<4.0"
 httpx2 = ">=2.13,<3.0"
 packaging = ">=24.2"
-pip = ">=24.3"
+pip = ">=26.2.2"
 platformdirs = ">=2.6,<5.0"
 psutil = ">=5.9,<8.0"
 python-dateutil = ">=2.9.0.post0"
@@ -302,15 +302,15 @@ cli = ["tomli ; python_version < \"3.11\""]
 
 [[package]]
 name = "dmgbuild"
-version = "1.6.5"
+version = "2.0.0"
 description = "macOS command line utility to build disk images"
 optional = false
-python-versions = ">=3.9"
+python-versions = ">=3.11"
 groups = ["main"]
 markers = "sys_platform == \"darwin\""
 files = [
-    {file = "dmgbuild-1.6.5-py3-none-any.whl", hash = "sha256:e19ab8c5e8238e6455d9ccb9175817be7fd62b9cdd1eef20f63dd88e0ec469ab"},
-    {file = "dmgbuild-1.6.5.tar.gz", hash = "sha256:c5cbeec574bad84a324348aa7c36d4aada04568c99fb104dec18d22ba3259f45"},
+    {file = "dmgbuild-2.0.0-py3-none-any.whl", hash = "sha256:3d4f33f3a0def7ae2a43701a40aa6ae341f90445433694abd4bc67aab779d2f8"},
+    {file = "dmgbuild-2.0.0.tar.gz", hash = "sha256:8775460fd888aebf56ed1eb9b947ac67e0a100eae2c23718aceb6bfd54ef99d3"},
 ]
 
 [package.dependencies]
@@ -318,8 +318,7 @@ ds_store = ">=1.1.0"
 mac_alias = ">=2.0.1"
 
 [package.extras]
-dev = ["coverage (==7.7.0)", "pre-commit (==4.1.0)", "pytest (==8.3.5)", "tox (==4.24.2)"]
-docs = ["furo (==2024.8.6)", "sphinx (==8.2.3)", "sphinx-autobuild (==2024.10.3)"]
+badge-icons = ["pyobjc-framework-Quartz (>=3.0.4)"]
 
 [[package]]
 name = "ds-store"
@@ -636,14 +635,14 @@ files = [
 
 [[package]]
 name = "pip"
-version = "26.2"
+version = "26.3"
 description = "The PyPA recommended tool for installing Python packages."
 optional = false
 python-versions = ">=3.10"
 groups = ["main"]
 files = [
-    {file = "pip-26.2-py3-none-any.whl", hash = "sha256:931c303696af6fa3417112103b1cad26890e5a07eccb5b99783700e33f2b8aad"},
-    {file = "pip-26.2.tar.gz", hash = "sha256:2d8542afcc84cdd8e846c2b36b2861fad1da376dd98f8e7113e9108a3c331690"},
+    {file = "pip-26.3-py3-none-any.whl", hash = "sha256:f3b60b20ffaadd4415ed7957212a38ac63fa4c5fa375bd0f4a797777940fad13"},
+    {file = "pip-26.3.tar.gz", hash = "sha256:6c36ae7da8695be67e3cd9f7d87919667ced53f57ce2ede75d89b5912ed2bc4c"},
 ]
 
 [[package]]
@@ -1096,4 +1095,4 @@ virtualenv = ["build[virtualenv]"]
 [metadata]
 lock-version = "2.1"
 python-versions = "3.14.2"
-content-hash = "0804a18bfc71a3309246ea08429e5d2911dcbf32cd528c59e2e18e170a01b6d5"
+content-hash = "a105d0fcdafb33168c05799803987443f0b5dc6d60c91f37e063c894b2a80eca"
