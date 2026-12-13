@@ -56,20 +56,20 @@ chardet = ">=3.0.2"
 
 [[package]]
 name = "briefcase"
-version = "0.4.7"
+version = "0.4.8"
 description = "Tools to support converting a Python project into a standalone native application."
 optional = false
 python-versions = ">=3.11"
 groups = ["main"]
 files = [
-    {file = "briefcase-0.4.7-py3-none-any.whl", hash = "sha256:ce6784a9ca389e4afde39f8537a68c0ca2cb065c38479fda53ec0e7e4e264278"},
-    {file = "briefcase-0.4.7.tar.gz", hash = "sha256:a9ea1c5e7603eba82c22a51694077a6b96e3335756dee61a994ad64e091372c3"},
+    {file = "briefcase-0.4.8-py3-none-any.whl", hash = "sha256:1456e7bda8857fe408257c016d0e2665a11eedf0ac6f9aac1bc08bf6e7d69110"},
+    {file = "briefcase-0.4.8.tar.gz", hash = "sha256:db4d2fb5d89180bdf5ea1f6384c5726a793d79e7c8f62d34778a0751d1be537c"},
 ]
 
 [package.dependencies]
 chardet = "<8.0"
 cookiecutter = ">=2.6.0,<3.0"
-dmgbuild = {version = ">=1.6.4,<2.0", markers = "sys_platform == \"darwin\""}
+dmgbuild = {version = ">=2.0.0,<3.0", markers = "sys_platform == \"darwin\""}
 GitPython = ">=3.1,<4.0"
 httpx2 = ">=2.13,<3.0"
 packaging = ">=24.2"
@@ -302,15 +302,15 @@ cli = ["tomli ; python_version < \"3.11\""]
 
 [[package]]
 name = "dmgbuild"
-version = "1.6.5"
+version = "2.0.0"
 description = "macOS command line utility to build disk images"
 optional = false
-python-versions = ">=3.9"
+python-versions = ">=3.11"
 groups = ["main"]
 markers = "sys_platform == \"darwin\""
 files = [
-    {file = "dmgbuild-1.6.5-py3-none-any.whl", hash = "sha256:e19ab8c5e8238e6455d9ccb9175817be7fd62b9cdd1eef20f63dd88e0ec469ab"},
-    {file = "dmgbuild-1.6.5.tar.gz", hash = "sha256:c5cbeec574bad84a324348aa7c36d4aada04568c99fb104dec18d22ba3259f45"},
+    {file = "dmgbuild-2.0.0-py3-none-any.whl", hash = "sha256:3d4f33f3a0def7ae2a43701a40aa6ae341f90445433694abd4bc67aab779d2f8"},
+    {file = "dmgbuild-2.0.0.tar.gz", hash = "sha256:8775460fd888aebf56ed1eb9b947ac67e0a100eae2c23718aceb6bfd54ef99d3"},
 ]
 
 [package.dependencies]
@@ -318,8 +318,7 @@ ds_store = ">=1.1.0"
 mac_alias = ">=2.0.1"
 
 [package.extras]
-dev = ["coverage (==7.7.0)", "pre-commit (==4.1.0)", "pytest (==8.3.5)", "tox (==4.24.2)"]
-docs = ["furo (==2024.8.6)", "sphinx (==8.2.3)", "sphinx-autobuild (==2024.10.3)"]
+badge-icons = ["pyobjc-framework-Quartz (>=3.0.4)"]
 
 [[package]]
 name = "ds-store"
@@ -348,7 +347,7 @@ version = "4.3.0"
 description = "A platform independent file lock."
 optional = false
 python-versions = ">=3.11"
-groups = ["main", "dev"]
+groups = ["main"]
 files = [
     {file = "filelock-4.3.0-py3-none-any.whl", hash = "sha256:f933f39f7e01249a4a49b9abab30edc6d4b874624c3de5dd0b0d137aa8adb979"},
     {file = "filelock-4.3.0.tar.gz", hash = "sha256:143407310acf479e82d88068e3b9a6486f45fb410c0ed8729fe7359eaabeb6f1"},
@@ -930,7 +929,7 @@ version = "84.1.0"
 description = "Most extensible Python build backend with support for C/C++ extension modules"
 optional = false
 python-versions = ">=3.10"
-groups = ["main", "dev"]
+groups = ["main"]
 files = [
     {file = "setuptools-84.1.0-py3-none-any.whl", hash = "sha256:5231689c6ac8156cd155cfb98c3fd6fb252c3e7e9bd3d78b64d3c55f132624c9"},
     {file = "setuptools-84.1.0.tar.gz", hash = "sha256:23657205b63d4d31395ab917815247f694aafad28cd21316bf5fd45a51048ea0"},
@@ -1096,4 +1095,4 @@ virtualenv = ["build[virtualenv]"]
 [metadata]
 lock-version = "2.1"
 python-versions = "3.14.2"
-content-hash = "c200912c78a03286117a34fa6cbc81b68c94b6aad59a0ff5decb066f8eb22372"
+content-hash = "a105d0fcdafb33168c05799803987443f0b5dc6d60c91f37e063c894b2a80eca"
